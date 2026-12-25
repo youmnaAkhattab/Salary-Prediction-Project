@@ -2,7 +2,7 @@
 
 Predicts an employee's annual salary from age, gender, education level, job title, years of experience and country, with a Streamlit interface.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Live demo:** https://salary-prediction-project-yaf3tsm3dgdwdpnnmktppm.streamlit.app/
 
 ## Dataset
 `Data/Salary_Data_Based_country_and_race.csv` (6,704 rows).
